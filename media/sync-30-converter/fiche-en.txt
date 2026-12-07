@@ -1,0 +1,19 @@
+Sync 30 Converter
+
+Convert files offline and resize images in pixels or by percentage.
+
+Turn a video into an MP3, export PDF pages as images or resize artwork to a precise cover size. Sync 30 Converter processes files on your Android device and saves a new copy.
+
+Classic converter
+• Convert audio and video, for example WAV to MP3, MP4 to WebM or video to animated GIF.
+• Change image formats, extract text from a PDF or save its pages as PNG images in a ZIP archive.
+• Convert table values between CSV, TSV and XLSX, or package multiple files into a ZIP, 7z or TAR.GZ archive.
+
+Resize image
+• Set the width and height in pixels or by percentage. Lock the aspect ratio to keep the original proportions.
+• Preview your image, choose a preset width or enter exact dimensions such as 3,000 × 3,000 px.
+• Save as JPG, PNG or WebP, then open or share the result from the app.
+
+Available output formats depend on the selected file. Document conversion extracts text already present in the file. Spreadsheet conversion reads values from the first sheet. Scanned PDF pages can be exported as images.
+
+One-time purchase. No account, ads or subscription. Interface available in English, French and Spanish.
